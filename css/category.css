@@ -1,0 +1,265 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+a{
+    color: #0F172A;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color:#334155
+}
+.header a{
+    text-decoration: none;
+}
+.header a:hover{
+    text-decoration: underline;
+}
+.header .login-signup-cart{
+    display: flex;
+    flex-direction: row;
+    align-items: center;;
+    gap:10px
+}
+.header .login-button{
+    width:65px;
+    height: 40px;
+    background-color: white;
+    color: #334155;
+}
+.header .signup-button{
+    width:65px;
+    height: 40px;
+    background-color:#334155;
+    color: white;
+}
+
+.header .category-text ,.teach-text{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    font-style: medium;
+
+}
+.header .byway-text{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+}
+.header .logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px
+
+}
+.header .search-bar input{
+    width:622px ;
+    height:40px ;
+    color:#334155;
+    border:2px solid #334155;
+    padding-left: 10px;
+    border-radius: 10px;
+
+    
+}
+button{
+    width: 50px;
+    height: 30px;
+    background-color: white;
+    border: transparent;
+}
+button:hover{
+    transform: scale(1.09);
+}
+
+.icons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px
+
+}
+.icons .setting-button{
+    margin-bottom: 10px;
+
+}
+.header-text{
+    padding: 20px;
+}
+.category-container{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 20px;
+    flex:1;
+    margin-top: 7%;
+
+}
+
+
+.course-card {
+    min-width: 230px;
+    height: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  max-width: 40px;
+    
+}
+
+.course-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+
+.course-card h3 {
+    color: #0F172A;
+}
+.course-card p{
+    color:#334155;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    text-align: left;
+
+}
+
+.price {
+    font-weight: 600;
+    font-size: 18px;
+    margin-top: 10px;
+    color:#0F172A;
+    line-height: 160%;
+
+}
+.rating img{
+    width: 125px;
+    height: 30px;
+}
+.rating{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px
+}
+.instructors-grid ,.featured-courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    margin-left: 7%;
+    margin-right: 7%;
+    margin-bottom: 7%;
+}
+.instructor-card{
+    min-width: 200px;
+    max-height: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+}
+.instructor-card  .instructor-footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.instructor-card .rating{
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px
+}
+.instructor-card .rating img{
+    width: 19px;
+    height: 19px
+}
+
+
+
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content:flex-start l;
+    padding-left: 10%;
+    
+    
+}
+.instructor-card img{
+    width:100%;
+    height: 250px;
+    object-position: top;
+    border-radius: 12px;
+
+}
+.instructor-card h3,p{
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer-container{
+    background-color: #1E293B;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 400px;
+    min-height: 350px;
+    
+}
+.footer-container h4{
+    color: white;
+    font-weight: 600;
+    line-height: 160%;
+}
+.footer-container p{
+    color:#CBD5E1;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 160%;
+}
+.footer-container .box1,.box2,.box3,.box4{
+   height: 180px;
+}
+.footer-container .logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px
+}
+footer{
+    margin:-10px;
+
+}

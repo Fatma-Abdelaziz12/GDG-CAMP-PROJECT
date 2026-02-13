@@ -1,0 +1,9 @@
+document.getElementById("log-in-btn").addEventListener("click",function(){
+    window.location.href="../html/login.html";
+});
+document.getElementById("sign-up-btn").addEventListener("click",function(){
+    window.location.href="../html/signup.html";
+});
+document.getElementById("cart-btn").addEventListener("click",function(){
+    window.location.href="../html/cart.html";
+});

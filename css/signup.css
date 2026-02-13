@@ -1,0 +1,202 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color:#334155
+}
+.header a{
+    text-decoration: none;
+    color: #334155;
+}
+.header a:hover{
+    text-decoration: underline;
+}
+.header .login-signup-cart{
+    display: flex;
+    flex-direction: row;
+    align-items: center;;
+    gap:10px
+}
+.header .login-button{
+    width:65px;
+    height: 40px;
+    background-color: white;
+    color: #334155;
+}
+.header .cart-button{
+    background-color: white;
+    border: transparent;
+}   
+.header .signup-button{
+    width:65px;
+    height: 40px;
+    background-color:#334155;
+    color: white;
+}
+
+.header .category-text ,.teach-text{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    font-style: medium;
+
+}
+.header .byway-text{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+}
+.header .logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px
+
+}
+.header .search-bar input{
+    width:622px ;
+    height:40px ;
+    color:#334155;
+    border:2px solid #334155;
+    padding-left: 10px;
+    border-radius: 10px
+    
+}
+
+.signup-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-left: -90px;
+    margin-bottom: -30px;
+}
+ .signup-container .signup-content{
+width: 690px;
+height: 467px;
+margin-top: 50px;
+margin-left: -20px ;
+display: flex;
+flex-direction: column;
+gap:20px;
+
+}
+.signup-content h1{
+    text-align: center;
+    color:#334155;
+}
+.signin-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.signin-container p{
+    color:#94A3B8;
+    font-size: 14px;
+    font-weight: 400;
+
+}
+.signin-container hr{
+    width: 280px;
+    align-self: center;
+    background-color: #94A3B8;
+
+;
+}
+
+.signup-image{
+    margin-left:-200px;
+    
+
+}
+.fullname{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 700px;
+    gap:15px;
+}
+.password{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 700px;
+    gap:10px
+}
+.signup-content .buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.buttons button{
+    width: 220px;
+    height: 50px;
+    background-color: white;
+    border-radius: 10px;
+    border:2px solid #94A3B8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150px;
+
+
+}
+form label{
+    color:#0F172A;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 160%;
+}
+form input{
+    border-radius: 7px;
+    border:2px solid #94A3B8;
+    width: 690px;
+    height: 45px;
+    padding-left: 10px;
+    
+
+
+}
+
+
+form button{
+    width:200px;
+    height: 50px;
+    background-color: black;
+    color:white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+
+}
+button:hover{
+    transform: scale(1.03);
+}
+.google{
+    color:red;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150px
+}
+.facebook{
+    color:blue;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150px
+}
+.microsoft{
+    color:black;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150px
+}

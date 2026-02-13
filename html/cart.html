@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPPING-CART</title>
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><img src="../images/logo.png" alt=" frame-icon" >
+            <a class="byway-text" href="./index.html">Byway</a>
+        </div>
+        <nav class="category-text">
+            <a href="../html/category.html">Categories</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder= "Search courses">
+
+        </div>
+        <div class="teach-text">
+            <a href="./index.html">Teach on Byway</a>
+        </div>
+        <div class="icons">
+            <button class="heart-button"><img src="../images/heart.png" alt="heart-icon" width="20px" height="20px"> </button>
+            <button id="cart-btn" class="cart-button"><img src="../images/Frame 427318762.png" alt="cart-icon"></button>
+            <button class="bell-button"><img src="../images/bell-01.png" alt="cart-icon"></button>
+            <button class="setting-button"><img src="../images/Ellipse 4.png" alt="setting-icon"></button>
+            
+        </div>
+    </header>
+    <hr>
+    <section>
+        <div class="cart-container">
+            
+            <div class="cart-content">
+            <div class="content-header">
+            <h2>Shopping Cart</h2>
+            <div class="links">
+            <a href="./cateogory.html">Categories</a>
+            <img src="../images/chevron-right-small.png" alt="small-arrow-icon" width="22px" height="22px">
+            <a href="#details">Details</a>
+            <img src="../images/chevron-right-small.png" alt="small-arrow-icon"width="22px" height="22px">
+            <a href="./cart.html" class="current-link">Shopping Cart</a>
+            </div>
+            </div>
+            <p> 1 Course in cart</p>
+            <hr>
+         
+                <div id="cart" class="cart"></div>
+
+            </div>
+           
+
+            <div class="cart-table">
+          
+                <table>
+                    <caption>Order Details</caption>
+                    <tbody>
+                        <tr>
+                            <td>Price</td>
+                            <td class="price">$300.00</td>
+                        </tr>
+                        <tr>
+                            <td>Discount</td>
+                            <td class="discount">-$10.00</td>
+                        </tr>
+                        <tr>
+                            <td>Tax</td>
+                            <td class="tax">$20.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="total">
+                        <tr>
+                            <td>Total</td>
+                            <td>$290.00</td>
+                        </tr>
+                    </tfoot>
+                    
+            </table>
+            <button> proceed to checkout</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="box1">
+                <div class="logo">
+                <img src="../images/logo.png" alt="logo "><h4>Byway</h4>
+                </div>
+                <p>Empowering learners through accessible and engaging online<br>education.<br>Byway is a leading online learning platform dedicated to<br>providing high-quality, flexible, and affordable<br> educational experiences.</p>
+            </div>
+            <div class="box2">
+                <h4>Get Help</h4>
+                <p>Contact Us<br>Latest Articles<br>FAQ</p>
+            </div>
+            <div class="box3">
+                <h4>Programs</h4>
+                <p>Art & Design<br>Business<br>IT & Software<br>Languages<br>Programming</p>
+            </div>
+            <div class="box4">
+                <h4>Contact Us</h4>
+                <p>Address: 123 Main Street, Anytown, CA 12345<br>Tel: +(123) 456-7890<br>Mail: bywayedu@webkul.in</p>
+                <img src="../images/image 3.png" alt="contactus-icon">
+            </div>
+        </div>
+    </footer>
+    <script src="../javascript/cart.js"></script>
+</body>
+</html>
